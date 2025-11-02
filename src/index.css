@@ -1,0 +1,6 @@
+/* Este archivo se usa para reseteos globales mínimos.
+   La mayoría de los estilos están en styles.css */
+body {
+  margin: 0;
+  padding: 0;
+}
